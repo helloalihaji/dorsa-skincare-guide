@@ -1,0 +1,839 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#fbf8f3" />
+  <title>راهنمای اختصاصی اسکین‌کر و زیبایی درسا ✨ | دسامبر ۲۰۲۶</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=Vazirmatn:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #fbf8f3;
+      --surface: #ffffff;
+      --soft: #f5eee4;
+      --blush: #f7e6df;
+      --ink: #241914;
+      --muted: #6e5b50;
+      --gold: #b5843b;
+      --gold-bg: #fdf5e6;
+      --rose: #b84b5c;
+      --rose-bg: #fdf0f2;
+      --sage: #2b6e52;
+      --sage-bg: #edf8f2;
+      --border: rgba(110, 91, 80, 0.16);
+      --shadow: 0 12px 32px rgba(36, 25, 20, 0.06);
+      --radius: 20px;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; -webkit-tap-highlight-color: transparent; }
+    body {
+      margin: 0;
+      font-family: 'Vazirmatn', -apple-system, BlinkMacSystemFont, sans-serif;
+      background:
+        radial-gradient(ellipse 80% 35% at 15% 0%, rgba(247, 224, 212, 0.65), transparent 60%),
+        radial-gradient(ellipse 70% 30% at 88% 4%, rgba(235, 214, 178, 0.45), transparent 55%),
+        var(--bg);
+      color: var(--ink);
+      line-height: 1.75;
+      padding-bottom: 4.5rem;
+    }
+
+    .wrap { max-width: 980px; margin: 0 auto; padding: 1.25rem 1rem 2rem; }
+
+    /* Luxury Editorial Hero */
+    .hero {
+      background: linear-gradient(160deg, #fffdf9 0%, #f8efe3 100%);
+      border: 1px solid rgba(181, 132, 59, 0.28);
+      border-radius: 28px;
+      padding: 1.75rem 1.35rem 1.5rem;
+      text-align: center;
+      box-shadow: var(--shadow);
+      margin-bottom: 1.15rem;
+    }
+    .hero-en {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-style: italic;
+      font-size: 1rem;
+      letter-spacing: 0.16em;
+      color: var(--gold);
+      margin-bottom: 0.35rem;
+      font-weight: 700;
+    }
+    .hero h1 {
+      margin: 0 0 0.5rem;
+      font-size: clamp(1.45rem, 4.8vw, 2.05rem);
+      font-weight: 900;
+      letter-spacing: -0.01em;
+      color: var(--ink);
+      line-height: 1.35;
+    }
+    .hero p {
+      margin: 0 auto 1.1rem;
+      max-width: 650px;
+      font-size: 0.92rem;
+      color: var(--muted);
+    }
+    .vanity-pills {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 0.4rem;
+    }
+    .v-pill {
+      font-size: 0.76rem;
+      font-weight: 700;
+      padding: 0.28rem 0.72rem;
+      border-radius: 999px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      color: var(--ink);
+    }
+    .v-pill.warn { background: var(--rose-bg); border-color: rgba(184, 75, 92, 0.3); color: var(--rose); }
+    .v-pill.good { background: var(--sage-bg); border-color: rgba(43, 110, 82, 0.28); color: var(--sage); }
+
+    /* Sticky 3-Tab Switcher */
+    .tabs-bar {
+      position: sticky;
+      top: 0.5rem;
+      z-index: 30;
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 0.42rem;
+      padding: 0.42rem;
+      margin-bottom: 1.25rem;
+      border-radius: 18px;
+      background: rgba(255, 253, 249, 0.92);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      border: 1px solid rgba(181, 132, 59, 0.26);
+      box-shadow: 0 10px 26px rgba(36, 25, 20, 0.08);
+    }
+    .tab-btn {
+      border: none;
+      background: transparent;
+      color: var(--muted);
+      font-family: inherit;
+      font-size: 0.82rem;
+      font-weight: 800;
+      padding: 0.68rem 0.45rem;
+      border-radius: 13px;
+      cursor: pointer;
+      transition: background 180ms ease, color 180ms ease, transform 120ms ease;
+    }
+    .tab-btn:active { transform: scale(0.97); }
+    .tab-btn.active {
+      background: linear-gradient(135deg, #2d1e17, #4a3125);
+      color: #fffaf2;
+      box-shadow: 0 6px 16px rgba(45, 30, 23, 0.22);
+    }
+    .tab-panel { display: none; animation: fadeIn 220ms ease; }
+    .tab-panel.active { display: block; }
+    @keyframes fadeIn { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: translateY(0); } }
+
+    /* Summary & Alert Boxes */
+    .callout {
+      border-radius: var(--radius);
+      padding: 1rem 1.15rem;
+      margin-bottom: 1.1rem;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      box-shadow: var(--shadow);
+    }
+    .callout.gold { background: var(--gold-bg); border-color: rgba(181, 132, 59, 0.35); }
+    .callout.rose { background: var(--rose-bg); border-color: rgba(184, 75, 92, 0.35); }
+    .callout.sage { background: var(--sage-bg); border-color: rgba(43, 110, 82, 0.32); }
+    .callout h3 { margin: 0 0 0.4rem; font-size: 0.98rem; font-weight: 900; }
+    .callout p, .callout li { margin: 0.25rem 0; font-size: 0.87rem; color: #3d2d25; }
+    .callout ul { margin: 0.35rem 0 0; padding-inline-start: 1.2rem; }
+
+    /* Section Headings */
+    .sec-title {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.6rem;
+      margin: 1.5rem 0 0.75rem;
+      padding-bottom: 0.45rem;
+      border-bottom: 1.5px solid rgba(181, 132, 59, 0.25);
+    }
+    .sec-title h2 { margin: 0; font-size: 1.15rem; font-weight: 900; }
+    .sec-sub { font-size: 0.78rem; font-weight: 700; color: var(--gold); }
+
+    /* Product Cards Grid */
+    .cards-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(290px, 1fr));
+      gap: 0.9rem;
+    }
+    .p-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 1.05rem;
+      box-shadow: var(--shadow);
+      display: flex;
+      flex-direction: column;
+      gap: 0.55rem;
+      position: relative;
+      transition: border-color 160ms ease, transform 160ms ease;
+    }
+    .p-card.selected { border-color: var(--gold); box-shadow: 0 0 0 2px rgba(181, 132, 59, 0.22), var(--shadow); }
+    .p-top { display: flex; align-items: flex-start; justify-content: space-between; gap: 0.5rem; }
+    .p-cat { font-size: 0.72rem; font-weight: 800; color: var(--gold); background: var(--gold-bg); border: 1px solid rgba(181, 132, 59, 0.28); padding: 0.18rem 0.6rem; border-radius: 999px; }
+    .p-cat.pick { color: var(--sage); background: var(--sage-bg); border-color: rgba(43, 110, 82, 0.3); }
+    .p-cat.caution { color: var(--rose); background: var(--rose-bg); border-color: rgba(184, 75, 92, 0.3); }
+    .p-title { margin: 0; font-size: 0.98rem; font-weight: 900; line-height: 1.45; }
+    .p-en { direction: ltr; text-align: right; font-size: 0.8rem; font-weight: 700; color: var(--muted); }
+    .p-why { margin: 0; font-size: 0.84rem; color: #47362d; line-height: 1.7; }
+    .p-meta { display: flex; flex-wrap: wrap; gap: 0.38rem; font-size: 0.75rem; font-weight: 700; color: var(--muted); }
+    .p-meta span { background: var(--soft); padding: 0.16rem 0.52rem; border-radius: 8px; }
+    .p-price-row {
+      margin-top: auto;
+      padding-top: 0.6rem;
+      border-top: 1px dashed var(--border);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.5rem;
+      flex-wrap: wrap;
+    }
+    .p-price { font-size: 1.05rem; font-weight: 900; color: var(--ink); }
+    .p-price small { display: block; font-size: 0.72rem; font-weight: 600; color: var(--muted); }
+    .p-actions { display: flex; gap: 0.4rem; align-items: center; }
+    .btn-link {
+      display: inline-flex; align-items: center; gap: 0.3rem;
+      text-decoration: none; font-size: 0.78rem; font-weight: 800;
+      padding: 0.45rem 0.8rem; border-radius: 11px;
+      background: linear-gradient(135deg, #2d1e17, #4a3125); color: #fffaf2;
+    }
+    .btn-link.alt { background: var(--soft); color: var(--ink); border: 1px solid var(--border); }
+    .chk-btn {
+      border: 1.4px solid var(--gold); background: var(--gold-bg); color: #7a551c;
+      font-family: inherit; font-size: 0.76rem; font-weight: 800;
+      padding: 0.42rem 0.7rem; border-radius: 11px; cursor: pointer;
+    }
+    .chk-btn.on { background: var(--sage); border-color: var(--sage); color: #fff; }
+
+    /* Responsive Tables */
+    .tbl-wrap {
+      overflow-x: auto;
+      -webkit-overflow-scrolling: touch;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      margin-bottom: 1.1rem;
+    }
+    table { width: 100%; border-collapse: collapse; min-width: 680px; font-size: 0.83rem; }
+    th, td { padding: 0.72rem 0.75rem; text-align: right; border-bottom: 1px solid rgba(110, 91, 80, 0.12); vertical-align: top; }
+    th { background: #f6efe4; font-weight: 900; color: var(--ink); white-space: nowrap; }
+    tr:last-child td { border-bottom: none; }
+    .win-badge { display: inline-block; font-size: 0.73rem; font-weight: 800; padding: 0.18rem 0.55rem; border-radius: 8px; background: var(--sage-bg); color: var(--sage); border: 1px solid rgba(43, 110, 82, 0.28); }
+    .warn-badge { display: inline-block; font-size: 0.73rem; font-weight: 800; padding: 0.18rem 0.55rem; border-radius: 8px; background: var(--rose-bg); color: var(--rose); border: 1px solid rgba(184, 75, 92, 0.28); }
+    .map-chip { display: inline-block; font-size: 0.74rem; font-weight: 800; padding: 0.2rem 0.55rem; border-radius: 8px; text-decoration: none; background: var(--soft); color: var(--ink); border: 1px solid var(--border); margin: 0.12rem; white-space: nowrap; }
+
+    /* Floating Interactive Cart Summary Bar */
+    .cart-dock {
+      position: fixed; left: 0.75rem; right: 0.75rem; bottom: calc(0.65rem + env(safe-area-inset-bottom, 0px));
+      z-index: 40; max-width: 940px; margin: 0 auto;
+      background: rgba(36, 25, 20, 0.95); color: #fffaf2;
+      backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px);
+      border: 1px solid rgba(215, 173, 108, 0.42); border-radius: 18px;
+      padding: 0.7rem 1rem; display: flex; align-items: center; justify-content: space-between; gap: 0.75rem; flex-wrap: wrap;
+      box-shadow: 0 16px 38px rgba(24, 15, 10, 0.35);
+    }
+    .cart-dock.hidden { display: none; }
+    .cart-nums { font-size: 0.8rem; line-height: 1.5; }
+    .cart-nums strong { color: #f7d99c; }
+    .cart-status { font-size: 0.76rem; font-weight: 800; padding: 0.28rem 0.7rem; border-radius: 999px; background: rgba(92, 224, 158, 0.2); color: #a8f0ca; }
+    .cart-status.over { background: rgba(248, 113, 113, 0.25); color: #fecaca; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header class="hero">
+      <div class="hero-en">DORSA’S CURATED BEAUTY EDIT · DEC 2026</div>
+      <h1>راهنمای اختصاصی اسکین‌کر و خرید هوشمندِ درسا ✨</h1>
+      <p>
+        چیده‌شده دقیقاً بر اساس میز آرایش و نیازِ پوست درسا در هوای خشک زمستان ایروان — همراه با بررسی کامل
+        فروشگاه‌های <strong>SOME BY MI</strong> در ایروان و مقایسه‌ی ارزان‌ترین قیمت‌های اصلِ کل دنیا تا تحویل در ایروان!
+      </p>
+      <div class="vanity-pills">
+        <span class="v-pill">🫧 پوست دهیدراته / نرمال رو به خشک</span>
+        <span class="v-pill">✨ آبرسانی عمیق + شفافیت + دور چشم ۲۹ سالگی</span>
+        <span class="v-pill">🍑 رایحه‌های گرم وانیلی و هلویی</span>
+        <span class="v-pill">🌀 موی فر / موج‌دار</span>
+        <span class="v-pill good">💎 ست با: Drunk Elephant · Chanel · Fenty · Bvlgari</span>
+        <span class="v-pill warn">⛔ پرهیز از لاین‌های اسیدی پوست چرب (مثل Some By Mi سبز)</span>
+      </div>
+    </header>
+
+    <nav class="tabs-bar" role="tablist" aria-label="بخش‌های راهنما">
+      <button class="tab-btn active" data-tab="wishlist" type="button">✨ لیست اختصاصی درسا</button>
+      <button class="tab-btn" data-tab="somebymi" type="button">🌿 SOME BY MI ایروان</button>
+      <button class="tab-btn" data-tab="global" type="button">🌍 ارزان‌ترین قیمت دنیا</button>
+    </nav>
+
+    <!-- ==================== TAB 1: PERSONALIZED WISHLIST ==================== -->
+    <section id="tab-wishlist" class="tab-panel active">
+      <div class="callout gold">
+        <h3>💡 جمع‌بندی هوشمندانه قبل از سفارش (چطور با کمترین هزینه و ۱۰۰٪ اصالت بخریم؟)</h3>
+        <ul>
+          <li><strong>سرم‌ها، رتینول، تونر، ماسک و مو از <code>Amazon.com</code> (فقط با <code>Onex Buy for Me</code>):</strong> در تخفیف‌های دسامبر ۲۰۲۶، استورهای رسمی آمازون آمریکا (<code>Medicube</code>، <code>SOME BY MI</code>، <code>BIODANCE</code>، <code>Anua</code>، <code>SKIN1004</code>) حتی با کارمزد ۵٪ و کرایه هوایی Onex حدود <strong>۴۰ تا ۵۵٪ ارزان‌تر از ایروان</strong> تمام می‌شوند! *(نرخ مبنا: <code>1$ = 361 ֏</code> · حمل Onex: <code>490 ֏/100g</code> تا ۱ کیلو و <code>6,000 ֏/kg</code> بالای ۱ کیلو)*</li>
+          <li><strong>⛔ تله‌ی مهم ضدآفتاب کره‌ای در آمازون و iHerb:</strong> به‌خاطر قوانین FDA آمریکا، ضدآفتاب‌های <code>BOJ</code>، <code>SKIN1004</code> و <code>Round Lab</code> در آمازون آمریکا یا فیک/متفرقه هستند یا با فیلترهای قدیمی آمریکایی (Avobenzone) بازفرموله شده‌اند! ضدآفتاب کره‌ای اصل (<code>SPF50+ PA++++</code>) و <code>Laneige</code> را فقط از <strong>YesStyle مستقیم به ارمنستان</strong> (ارسال رایگان بالای ۲۳٬۱۰۰ درام!) یا در ایروان از <strong>EgoBeauty.am</strong> بخرید.</li>
+          <li><strong>⚠️ قانون ایمنی پرداخت:</strong> روی <code>Amazon.com</code> <strong>هرگز</strong> مستقیم Checkout نکنید — لینک را در <strong>Onex Buy for Me</strong> (اکانت <code>ARM397998</code>) بدهید و با موجودی درام بپردازید. هر بسته زیر <strong><code>€180</code> (~$195 / ۷۰٬۴۰۰ درام)</strong> بماند تا <strong>۰٪ گمرک</strong> بخورد!</li>
+        </ul>
+      </div>
+
+      <div class="sec-title">
+        <h2>✨ ۱۴ پیشنهاد تاییدشده دقیقاً برای روتینِ درسا</h2>
+        <span class="sec-sub">روی «+ سبد» بزنید تا جمع دلاری، درام و سقف گمرک زنده حساب شود</span>
+      </div>
+      <div id="wishlist-grid" class="cards-grid"></div>
+
+      <div class="callout rose" style="margin-top:1.25rem;">
+        <h3>🚨 ۳ هشدار صادقانه (چرا بعضی محصولات معروف را از آمازون حذف کردیم؟)</h3>
+        <ul>
+          <li><strong>ضدآفتاب <code>Beauty of Joseon Relief Sun SPF50+</code> روی آمازون:</strong> نسخه رسمی کره‌ای وجود ندارد و تمام لیستینگ‌های فعلی فروشنده متفرقه/<code>Generic</code> هستند (ریسک بالای فیک!). برای آمازون آمریکا <strong>Supergoop! Glowscreen</strong> (ساخته شده برای فرمول آمریکا و هم‌سبک Chanel Water-Fresh Tint) یا <strong>La Roche-Posay UV Hydra</strong> انتخاب امن است، و برای BOJ کره‌ای اصل ← <strong>YesStyle مستقیم</strong> (۴٬۵۵۰ درام) یا <strong>EgoBeauty.am</strong> (۸٬۰۰۰ درام).</li>
+          <li><strong>ماسک موی <code>Shiseido / FineToday Fino</code> روی آمازون:</strong> باکس خریدش بین فروشنده‌های متفرقه و فیک‌های ۵ دلاری می‌چرخد و از ارمنستان امکان مرجوعی نیست! جایگزین ۱۰۰٪ رسمی و عالی برای موی فر: <strong>Briogeo Don't Despair, Repair!</strong> (حتی نسخه‌ی محدود <em>Birthday Cake Vanilla</em> دارد!).</li>
+          <li><strong>بادی‌میست <code>Sol de Janeiro Cheirosa 62</code>:</strong> ماده اولش الکل (<code>Alcohol Denat.</code>) است و پرواز هوایی Onex آمریکا روی اسپری‌های الکلی محدودیت IATA دارد — قبل از ثبت در چت Onex تایید بگیرید یا از جایگزین ۱۰۰٪ مجاز هوایی <strong>eos Vanilla Cashmere</strong> استفاده کنید.</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ==================== TAB 2: SOME BY MI YEREVAN ==================== -->
+    <section id="tab-somebymi" class="tab-panel">
+      <div class="callout gold">
+        <h3>🌿 حقیقتِ موجودی SOME BY MI در ایروان (بررسی‌شده ۱۷ دسامبر ۲۰۲۶)</h3>
+        <ul>
+          <li><strong>نماینده رسمی در ارمنستان ندارد:</strong> طبق سایت رسمی <code>en.somebymi.com</code>، تنها نماینده رسمی منطقه‌ی CIS در روسیه (<strong>Gold Apple</strong> و L'Etoile) است؛ در ایروان موجودی بسیار محدود است.</li>
+          <li><strong>تنها فروشگاه محلیِ دارای محصول مناسبِ پوست درسا (موجود تاییدشده):</strong> <a href="https://www.egobeauty.am/products/392583" target="_blank" rel="noopener"><strong>EgoBeauty.am</strong></a> کرم دور چشم <strong>Retinol Intense 30ml</strong> را با قیمت عالی <strong>۷٬۵۰۰ درام</strong> موجود دارد *(فقط پرداخت سایتش آنلاین با کارت است؛ برای نقدی درب منزل حتماً در واتساپ <code>+374 44 28-00-88</code> هماهنگ کنید)*.</li>
+          <li><strong>⚠️ تله‌ی مهمِ Sirun Ankyun (Rio Mall):</strong> این فروشگاه <code>SOME BY MI</code> دارد و نقدی/COD هم می‌پذیرد، <strong>اما تمام ۶ محصول آنلاینش از لاین سبزِ اسیدیِ جوش (AHA BHA PHA 30 Days)</strong> است که برای پوست دهیدراته‌ی درسا بیش‌ازحد خشک‌کننده است!</li>
+          <li><strong>بهترین راه برای کل لاین‌های پوست خشک (Retinol / Yuja / Beta-Panthenol / Propolis) با پول نقد درام:</strong> سفارش تجمیعی از استور رسمی آمازون آمریکا (<code>SOME BY MI_Official</code> — دور چشم فقط <strong>۴٬۹۶۰ ֏</strong> و سرم رتینول <strong>۵٬۷۳۰ ֏</strong> تمام‌شده!) یا <strong>Gold Apple / Ozon Official روسیه</strong> با <code>Onex Buy for Me</code> (۰٪ گمرک اوراسیا)، یا ارسال مستقیم رایگان از <strong>YesStyle</strong> و <strong>am.iherb.com</strong>!</li>
+        </ul>
+      </div>
+
+      <div class="cards-grid" style="margin-bottom:1.1rem;">
+        <div class="callout sage" style="margin:0;">
+          <h3>💚 لاین‌های عالی SOME BY MI برای پوست درسا</h3>
+          <ul>
+            <li><strong>Retinol Intense Eye Cream (30ml)</strong> — #۱ انتخاب! (۰.۱٪ رتینول ملایم + رتینال + پپتاید + پانتنول + هیالورونیک)</li>
+            <li><strong>Retinol Intense Reactivating Serum (30ml)</strong> — ۰.۱٪ رتینول + ۰.۵٪ باکوچیول با سرامید و اسکوالان (فقط شب‌ها + ضدآفتاب صبح)</li>
+            <li><strong>Beta-Panthenol Repair Cream (50ml) & Toner</strong> — بدون عطر، ۵٪ پانتنول برای ترمیم سد دفاعی در زمستان ایروان</li>
+            <li><strong>Propolis B5 Glow Barrier Serum / Cream</strong> — آبرسانی عسلی، درخشش و تسکین خشکی</li>
+            <li><strong>Yuja Niacin Blemish Serum (50ml)</strong> — روشن‌کننده و ضدلک با ۵–۱۰٪ نیاسینامید *(مدل ژل‌کرم سبک برای زمستان نگیرید)*</li>
+            <li><strong>Galactomyces Pure Vitamin C (30ml)</strong> — شفافیت صبحگاهی *(حتماً تاریخ تولید تازه باشد!)*</li>
+          </ul>
+        </div>
+        <div class="callout rose" style="margin:0;">
+          <h3>🔴 لاین‌هایی که درسا نباید بخرد (خشک‌کننده!)</h3>
+          <ul>
+            <li><strong>تمام لاین سبز <code>AHA BHA PHA 30 Days Miracle</code></strong> (تونر، سرم، کرم، فوم، کیت AC SOS) — اسید + درخت چای قوی مخصوص پوست چرب و جوش‌دار؛ در سرمای ایروان باعث پوسته‌پوسته و آسیب به سد دفاعی پوست خشک می‌شود!</li>
+            <li><strong>لاین <code>Super Matcha Pore Care</code></strong> (ماسک خاک‌رس و تونر منافذ) — مات‌کننده و چربی‌زدا.</li>
+            <li><strong><code>Truecica Mineral Tone-Up Suncream</code></strong> (موجود در EgoBeauty) — ضدآفتاب مینرال مات که روی پوست خشک می‌ماسد؛ به‌جایش ضدآفتاب کره‌ای آبرسان (BOJ یا SKIN1004) بگیرید.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="sec-title">
+        <h2>🏬 جدول کامل فروشگاه‌های SOME BY MI در ایروان و وضعیت اصالت</h2>
+        <span class="sec-sub">بررسی زنده‌ی ۱۷ دسامبر ۲۰۲۶</span>
+      </div>
+      <div class="tbl-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>فروشگاه و وضعیت</th>
+              <th>آدرس / ساعت / تلفن</th>
+              <th>پرداخت نقدی / COD</th>
+              <th>موجودی و قیمت‌های تاییدشده (درام)</th>
+              <th>اصالت و امتیاز</th>
+              <th>لینک و نقشه</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>EgoBeauty.am</strong><br><span class="win-badge">موجود تاییدشده · بهترین قیمت</span></td>
+              <td>فقط آنلاین (پیک ایروان ۶۰۰–۱٬۰۰۰ ֏ · رایگان بالای ۲۵K)<br><code>+374 44 28-00-88</code></td>
+              <td>⚠️ سایت کارت‌بانکی است (ArCa/Visa) — برای نقدی در واتساپ بپرسید</td>
+              <td>• <strong>Retinol Intense Eye Cream 30ml:</strong> <strong>۷٬۵۰۰ ֏</strong> ✅ (عالی برای درسا!)<br>• Truecica Tone-Up SPF: ۷٬۹۰۰ ֏ ⚠️<br>• Miracle Toner 150ml: ۸٬۲۰۰ ֏ ❌</td>
+              <td>معتبر (از ۲۰۲۱) · قیمت منطقی و نزدیک قیمت جهانی</td>
+              <td><a class="map-chip" href="https://www.egobeauty.am/products/392583" target="_blank" rel="noopener">لینک دور چشم ↗</a><a class="map-chip" href="https://www.egobeauty.am/" target="_blank" rel="noopener">سایت</a></td>
+            </tr>
+            <tr>
+              <td><strong>Sirun Ankyun</strong><br><span class="win-badge">موجود تاییدشده · ولی لاین سبز!</span></td>
+              <td><strong>Rio Mall</strong> طبقه ۱ (`8 Vahram Papazyan St`)<br>۱۰:۰۰–۲۲:۰۰ · <code>+374 93 434399</code></td>
+              <td>✅ <strong>نقدی حضوری</strong> + <strong>نقدی درب منزل در Buy.am</strong></td>
+              <td>۶ قلم آنلاین (همه لاین سبزِ جوش ❌): فوم ۹٬۹۰۰ ֏ · تونر/سرم/کرم ۱۲٬۰۰۰ ֏ · شوینده بدن ۱۳٬۰۰۰ ֏ · کیت ۱۳٬۹۰۰ ֏<br><em>*قبل رفتن زنگ بزنید شاید در قفسه مغازه Retinol/Yuja باشد.</em></td>
+              <td><strong>۵.۰★ در Buy.am</strong> · واردکننده معتبر *(در این فروشگاه Celimax Dual Barrier ۱۱٬۵۰۰ ֏ عالی برای درسا موجود است!)*</td>
+              <td><a class="map-chip" href="https://buy.am/en/shops/beautiful-corner" target="_blank" rel="noopener">Buy.am</a><a class="map-chip" href="https://www.google.com/maps/search/?api=1&query=Sirun+Ankyun+Rio+Mall+8+Vahram+Papazyan+Yerevan" target="_blank" rel="noopener">Google</a><a class="map-chip" href="https://yandex.com/maps/10262/yerevan/search/Sirun%20Ankyun%20Rio%20Mall/" target="_blank" rel="noopener">Yandex</a></td>
+            </tr>
+            <tr>
+              <td><strong>ArinSkin Korean Beauty</strong><br><span class="v-pill">حضوری معتبر · تماس بگیرید</span></td>
+              <td><strong>Tashir Street</strong> (طبقه ۱-، <strong>غرفه ۶۹</strong>، <code>6/2 Northern Ave</code>)<br>۱۰:۰۰–۲۲:۰۰ · <code>+374 94 590391</code></td>
+              <td>✅ <strong>نقدی درام</strong> *(کد <code>2GIS10</code> روی 2GIS برای ۱۰٪ تخفیف!)*</td>
+              <td>وب‌سایت فعلاً قطع است — موجودی <code>SOME BY MI</code> را تلفنی یا در دایرکت <code>@arinskin_korean_beauty</code> بپرسید.</td>
+              <td><strong>۵.۰★ گوگل و 2GIS</strong> · معتبرترین بوتیک مرکز شهر (از ۲۰۱۸، مشاور داروساز)</td>
+              <td><a class="map-chip" href="https://www.google.com/maps/search/?api=1&query=ArinSkin+Korean+beauty+Yerevan" target="_blank" rel="noopener">Google</a><a class="map-chip" href="https://yandex.com/maps/org/arinskin_korean_beauty/77883805255/" target="_blank" rel="noopener">Yandex</a></td>
+            </tr>
+            <tr>
+              <td><strong>Ozon Armenia (ویترین رسمی)</strong><br><span class="win-badge">ویترین رسمی برند · ۰٪ گمرک</span></td>
+              <td>تحویل به نقاط PVZ ایروان یا پیک (۱۰–۱۴ روز) · یا <strong>۴–۸ روز با Onex Buy for Me</strong></td>
+              <td>⚠️ پرداخت سایت کارت‌بانکی — <strong>با Onex Buy for Me کاملاً نقدی درام!</strong></td>
+              <td>• Retinol Eye Cream 30ml: ~۹٬۰۰۰–۱۰٬۷۰۰ ֏<br>• Galactomyces Vit C: ~۸٬۰۰۰–۹٬۵۰۰ ֏<br>• Beta-Panthenol Serum: ~۶٬۵۰۰–۷٬۰۰۰ ֏<br>• Yuja Cream 60g: ~۶٬۲۰۰–۶٬۷۰۰ ֏</td>
+              <td>فقط از <strong><code>Официальная витрина бренда</code></strong> (۱۸۹K+ سفارش) بخرید — نه فروشنده متفرقه!</td>
+              <td><a class="map-chip" href="https://www.ozon.ru/brand/some-by-mi-154712043" target="_blank" rel="noopener">ویترین رسمی Ozon ↗</a></td>
+            </tr>
+            <tr>
+              <td><strong>PRPUR / Beauty Box</strong><br><span class="v-pill">موجودی آنلاین نامشخص</span></td>
+              <td>PRPUR: <code>54/1 Pushkin St</code> (<code>+374 10 539030</code>)<br>Beauty Box: <code>26 Abovyan St</code> (<code>+374 55 897959</code>)</td>
+              <td>✅ نقدی حضوری</td>
+              <td>کاتالوگ آنلاین ندارند — قبل از مراجعه تلفنی استعلام بگیرید.</td>
+              <td>PRPUR کوچک و محلی · Beauty Box امتیاز <strong>۳.۵★</strong> (شکایت از رفتار فروشنده و تعویض‌نکردن)</td>
+              <td><a class="map-chip" href="https://www.google.com/maps/search/?api=1&query=PRPUR+54+Pushkin+Yerevan" target="_blank" rel="noopener">PRPUR</a><a class="map-chip" href="https://www.google.com/maps/search/?api=1&query=Beauty+Box+26+Abovyan+Yerevan" target="_blank" rel="noopener">Beauty Box</a></td>
+            </tr>
+            <tr>
+              <td><strong>CoCo Korean Beauty</strong><br><span class="warn-badge">❌ تله — هرگز نروید!</span></td>
+              <td><code>29 Tumanyan St</code> · ۱۰:۰۰–۰۰:۰۰</td>
+              <td>نقدی حضوری</td>
+              <td>لاین اسیدی را تبلیغ کرده ولی اتیکت قیمت ندارد!</td>
+              <td><strong>۲.۸★ گوگل / ۲.۹★ یاندکس:</strong> قیمت ۲ برابر بازار، بدون مرجوعی، گزارش پاک کردن دور شیشه‌ی بازشده و فروش به‌عنوان نو!</td>
+              <td><span class="warn-badge">پیشنهاد نمی‌شود</span></td>
+            </tr>
+            <tr>
+              <td><strong>Wildberries Armenia</strong><br><span class="warn-badge">🚨 ریسک فیک بسیار بالا!</span></td>
+              <td>۳۰۰+ شعبه PVZ ایروان</td>
+              <td>❌ فقط کارت آنلاین (بدون نقدی)</td>
+              <td>رتینولِ ۵۰۰ روبلی (~۲٬۲۰۰ ֏) = <strong>۱۰۰٪ فیک!</strong></td>
+              <td>یکی از پرفیک‌ترین برندها روی WB؛ تیک «Оригинал» تضمین قطعی نیست.</td>
+              <td><span class="warn-badge">پرهیز کنید</span></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="callout">
+        <h3>⏱️ صرفه‌جویی در وقت — فروشگاه‌ها و داروخانه‌هایی که تایید شد SOME BY MI ندارند:</h3>
+        <p>
+          <strong>Baseshop.am</strong> (و <strong>INDREAM</strong> که سایتش به Baseshop ریدایرکت می‌شود)، <strong>LunaBeauty.am</strong>، <strong>Mashk Skincare</strong>، <strong>Rouge</strong>، <strong>Burmunk</strong>، <strong>Mary Parfum</strong>، <strong>Hermitage</strong>، <strong>Cosmotheca</strong>، <strong>Alfa-Pharm</strong>، <strong>Natali Pharm</strong> (چک‌شده در لیست قیمت دسامبر ۲۰۲۶)، <strong>Tonus Pharm</strong> و <strong>Asteria</strong>.
+        </p>
+      </div>
+
+      <div class="callout rose">
+        <h3>🔎 ۲ نکته‌ی حیاتی اصالت و تاریخ انقضا در ایروان (۲۰۲۶)</h3>
+        <ul>
+          <li><strong>نبودنِ هولوگرام روی بطری طبیعی است!</strong> شرکت <code>SOME BY MI</code> به‌طور رسمی از <strong>۱ ژانویه ۲۰۲۳</strong> برچسب هولوگرام را حذف کرده؛ اصالت را از کیفیت چاپ، پلمپ کارخانه و تطابق بچ‌کد روی جعبه و بطری چک کنید.</li>
+          <li><strong>هشدار تاریخ انقضای جعلی در ایروان (گزارش تیر ۱۴۰۵ / ژوئیه ۲۰۲۶ سایت Hetq.am):</strong> چند مغازه در ایروان حین فروش محصولات کره‌ای منقضی‌شده با <strong>برچسب تاریخ جدید روی تاریخ اصلی</strong> دستگیر شدند! حتماً تاریخ حک‌شده/چاپیِ خودِ کارخانه روی تهِ تیوب/شیشه را ببینید (به‌خصوص برای <strong>رتینول</strong> و <strong>ویتامین C</strong>).</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ==================== TAB 3: GLOBAL CHEAPEST PRICES ==================== -->
+    <section id="tab-global" class="tab-panel">
+      <div class="callout sage">
+        <h3>🏆 حکم نهایی ۳ ایجنت: ارزان‌ترین راهِ خرید اصلِ دنیا برای تحویل در ایروان (دسامبر ۲۰۲۶)</h3>
+        <ul>
+          <li><strong>🥇 رتبه ۱ برای سرم‌ها، رتینول، پپتاید و ماسک (و پرداخت نقدی درام!):</strong> <strong>Amazon.com Official Stores از طریق <code>Onex Buy for Me</code></strong> — تخفیف‌های دسامبر ۲۰۲۶ حتی با ۵٪ کارمزد + حمل هوایی، ۴۰ تا ۵۵٪ ارزان‌تر از ایروان تمام می‌شود (مثال: کرم دور چشم رتینول Some By Mi فقط <strong>۴٬۹۶۰ درام</strong> تمام‌شده!).</li>
+          <li><strong>🥇 رتبه ۱ برای ضدآفتاب کره‌ای اصل (فیلتر کره‌ای!)، <code>Laneige</code> و تونرهای سنگین:</strong> <strong><a href="https://www.yesstyle.com/" target="_blank" rel="noopener">YesStyle.com</a> ارسال مستقیم رایگان به ارمنستان</strong> بالای <strong>۲۳٬۱۰۰ درام (~$60)</strong> — بدون هزینه‌ی وزن Onex، بدون ۵٪ کارمزد، با کد تخفیف <code>XMAS26</code> (۸ تا ۱۵٪) و <strong>ترفند مهم:</strong> در تسویه ارز را روی <strong>USD</strong> بگذارید (نمایش درام YesStyle حدود ۱۵–۱۸٪ گران‌تر حساب می‌کند!).</li>
+          <li><strong>⚡ سریع‌ترین ارسال مستقیم جهانی به لاکر Onex (۷ تا ۹ روز کاری!):</strong> <strong><a href="https://am.iherb.com/" target="_blank" rel="noopener">am.iherb.com</a></strong> (همکاری رسمی iHerb با Onex) — <strong>ارسال رایگان بالای ۲۴٬۰۰۰ درام</strong> مستقیم به لاکر <code>Erebuni Plaza</code> بدون هزینه‌ی وزن! *(فقط از iHerb ضدآفتاب کره‌ای نخرید چون فرمول FDA آمریکاست).*</li>
+          <li><strong>💎 ارزان‌ترین قیمت به ازای هر میل در کل کره زمین (پک‌های بزرگ):</strong> <strong><a href="https://global.oliveyoung.com/" target="_blank" rel="noopener">Olive Young Global</a></strong> (ارسال مستقیم رایگان به ارمنستان بالای <code>$60</code>) — پک ۱۱٠ میل <code>Medicube PDRN</code> = فقط <strong>۲٬۹۲۳ درام به ازای هر ۳۰ میل</strong> و پک ۷تایی <code>Biodance</code> = <strong>۱٬۲۳۸ درام هر ماسک!</strong></li>
+          <li><strong>❌ افسانه‌ی ردشده (Stylevana و روسیه):</strong> <strong>Stylevana</strong> اصلاً به ارمنستان ارسال مستقیم ندارد (تایید نوامبر ۲۰۲۶) و از مسیر آمریکا ۴ تا ۷ هفته طول می‌کشد؛ <strong>روسیه (Hollyshop / Gold Apple)</strong> هم به‌خاطر گرانی روبل (<code>4.39 ֏</code>) روی اکثر اقلام از ایروان گران‌تر درمی‌آید (به‌جز حراج‌های ۵۰٪ Gold Apple).</li>
+        </ul>
+      </div>
+
+      <div class="sec-title">
+        <h2>📊 مقایسه‌ی قیمتِ تمام‌شده تا دستِ درسا در ایروان (۱۰ محصول مرجع · درام)</h2>
+        <span class="sec-sub">نرخ: 1$ = 361 ֏ | 1₽ = 4.39 ֏ | گمرک ۰ ֏ زیر €180</span>
+      </div>
+      <div class="tbl-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>محصول مرجع (وزن بسته‌بندی)</th>
+              <th>ارزان‌ترینِ کل دنیا + قیمت</th>
+              <th>تمام‌شده در ایروان</th>
+              <th>گزینه‌ی دوم جهانی (تمام‌شده)</th>
+              <th>ارزان‌ترین فروشگاه ایروان</th>
+              <th>برنده و صرفه‌جویی</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>SOME BY MI Retinol Intense Eye Cream 30ml</strong><br><small>~90g</small></td>
+              <td><a href="https://www.amazon.com/dp/B0BMTSNW7V" target="_blank" rel="noopener">Amazon US Official</a><br><strong>$11.92</strong> *(عادی $18.10)*</td>
+              <td><strong>۴٬۹۵۹ ֏</strong></td>
+              <td><a href="https://www.yesstyle.com/en/some-by-mi-retinol-intense-advanced-triple-action-eye-cream-2023-version/info.html/pid.1126717153" target="_blank" rel="noopener">YesStyle مستقیم</a>: $17.08 → <strong>۶٬۱۶۶ ֏</strong> *(با کد ۱۰٪ ~۵٬۵۵۰ ֏)*</td>
+              <td>مشابه محلی: ~۱۰٬۹۰۰ تا ۱۲٬۰۰۰ ֏</td>
+              <td><span class="win-badge">Amazon US / YesStyle</span><br>صرفه‌جویی ~۵۵٪</td>
+            </tr>
+            <tr>
+              <td><strong>SOME BY MI Retinol Intense Serum 30ml</strong><br><small>~120g</small></td>
+              <td><a href="https://www.amazon.com/dp/B0BXGW8DRP" target="_blank" rel="noopener">Amazon US Official</a><br><strong>$13.57</strong> *(عادی $20.60)*</td>
+              <td><strong>۵٬۷۳۲ ֏</strong></td>
+              <td>YesStyle دوتایی $35.73 → <strong>۶٬۴۴۹ ֏ هر عدد</strong></td>
+              <td>سرم‌های مشابه: ۱۱٬۵۰۰ تا ۱۲٬۰۰۰ ֏</td>
+              <td><span class="win-badge">Amazon US Official</span><br>صرفه‌جویی ~۵۲٪</td>
+            </tr>
+            <tr>
+              <td><strong>SOME BY MI Yuja Niacin Serum 50ml</strong><br><small>~160g</small></td>
+              <td><a href="https://www.yesstyle.com/" target="_blank" rel="noopener">YesStyle</a> / <a href="https://global.oliveyoung.com/" target="_blank" rel="noopener">Olive Young</a><br><strong>$19.60</strong></td>
+              <td><strong>۷٬۰۷۶ ֏</strong><br><small>(با کد ۱۰٪ ~۶٬۳۶۸ ֏)</small></td>
+              <td><a href="https://am.iherb.com/" target="_blank" rel="noopener">am.iherb.com</a> (۷–۹ روز): <strong>۷٬۴۶۵ ֏</strong> · Gold Apple RU حراج: ۷٬۸۴۱ ֏</td>
+              <td>سرم‌های ۵۰ میل: ۱۲٬۰۰۰ تا ۱۴٬۹۰۰ ֏</td>
+              <td><span class="win-badge">YesStyle / iHerb AM</span><br>صرفه‌جویی ~۴۱٪</td>
+            </tr>
+            <tr>
+              <td><strong>SOME BY MI Galactomyces Vit C 30ml</strong><br><small>~120g</small></td>
+              <td>Amazon US Official (تخفیف)<br><strong>$13.82</strong> *(در صورت موجودی)*</td>
+              <td><strong>۵٬۸۲۶ ֏</strong></td>
+              <td><a href="https://am.iherb.com/" target="_blank" rel="noopener">am.iherb.com</a> (همیشگی!): <strong>۶٬۹۳۶ ֏</strong> · YesStyle: ۷٬۱۴۴ ֏</td>
+              <td>سرم ویتامین C محلی: ۱۲٬۰۰۰ تا ۱۴٬۹۰۰ ֏</td>
+              <td><span class="win-badge">iHerb AM / Amazon</span><br>صرفه‌جویی ~۴۸٪</td>
+            </tr>
+            <tr>
+              <td><strong>Beauty of Joseon Relief Sun 50ml</strong> *(فرمول کره‌ای!)*<br><small>~95g</small></td>
+              <td><a href="https://www.yesstyle.com/" target="_blank" rel="noopener">YesStyle مستقیم</a><br><strong>$12.60</strong></td>
+              <td><strong>۴٬۵۴۹ ֏</strong><br><small>(با کد ۱۰٪ ~۴٬۰۹۴ ֏)</small></td>
+              <td><a href="https://global.oliveyoung.com/" target="_blank" rel="noopener">Olive Young</a> پک ۲تایی $25.99 → <strong>۴٬۶۹۱ ֏/عدد</strong></td>
+              <td><a href="https://www.egobeauty.am/" target="_blank" rel="noopener">EgoBeauty.am</a>: <strong>۸٬۰۰۰ ֏</strong> *(Sirun Ankyun 10,500 · Baseshop 11,490)*</td>
+              <td><span class="win-badge">YesStyle مستقیم</span><br>۴۳٪ تا ۶۰٪ ارزان‌تر!<br><span class="warn-badge">⛔ آمازون/iHerb نخرید</span></td>
+            </tr>
+            <tr>
+              <td><strong>SKIN1004 Hyalu-Cica Sun Serum 50ml</strong> *(فرمول کره‌ای!)*<br><small>~100g</small></td>
+              <td><a href="https://www.yesstyle.com/" target="_blank" rel="noopener">YesStyle مستقیم</a><br><strong>$9.70</strong> *(۲تایی $18.34)*</td>
+              <td><strong>۳٬۵۰۲ ֏</strong><br><small>(۲تایی ۳٬۳۱۰ ֏/عدد!)</small></td>
+              <td>Olive Young Global: ۵٬۷۱۸ ֏ · Jolse (از آمریکا): ۵٬۷۹۳ ֏</td>
+              <td><a href="https://www.egobeauty.am/" target="_blank" rel="noopener">EgoBeauty.am</a>: <strong>۸٬۲۰۰ ֏</strong> *(Baseshop 10,590)*</td>
+              <td><span class="win-badge">YesStyle مستقیم</span><br>۵۷٪ تا ۶۷٪ ارزان‌تر!<br><span class="warn-badge">⛔ آمازون/iHerb نخرید</span></td>
+            </tr>
+            <tr>
+              <td><strong>BIODANCE Bio-Collagen Mask (4-Pack)</strong><br><small>~200g</small></td>
+              <td><a href="https://www.yesstyle.com/" target="_blank" rel="noopener">YesStyle</a> $19.00 · پک ۷تایی <strong>Olive Young</strong> $24.01!</td>
+              <td><strong>۶٬۸۵۹ ֏</strong><br><small>(معادل OY ۷تایی: ۴٬۹۵۳ ֏!)</small></td>
+              <td><a href="https://www.amazon.com/dp/B0B2RM68G2" target="_blank" rel="noopener">Amazon US</a>: <strong>۷٬۰۴۵ ֏</strong> · <a href="https://am.iherb.com/" target="_blank" rel="noopener">am.iherb</a>: <strong>۷٬۱۶۱ ֏</strong></td>
+              <td><a href="https://baseshop.am/" target="_blank" rel="noopener">Baseshop.am</a>: <strong>۱۱٬۹۰۰ ֏</strong> *(تکی ۳٬۵۰۰ ֏)*</td>
+              <td><span class="win-badge">OY 7-Pack / YesStyle</span><br>صرفه‌جویی ۴۰ تا ۵۸٪</td>
+            </tr>
+            <tr>
+              <td><strong>LANEIGE Lip Sleeping Mask 20g</strong><br><small>~80g</small></td>
+              <td><a href="https://www.yesstyle.com/" target="_blank" rel="noopener">YesStyle مستقیم</a><br><strong>$11.48</strong> *(۲تایی $22)*</td>
+              <td><strong>۴٬۱۴۴ ֏</strong><br><small>(با کد ۱۰٪ ~۳٬۷۳۰ ֏)</small></td>
+              <td>Olive Young Global: $16.70 → <strong>۶٬۰۲۹ ֏</strong> · ❌ Amazon US: ۹٬۴۸۹ ֏</td>
+              <td><a href="https://paguchi.am/product/laneige-lip-sleeping-mask-berry" target="_blank" rel="noopener">Paguchi.am</a>: <strong>۹٬۰۰۰ ֏</strong> *(Sirun Ankyun 10,900)*</td>
+              <td><span class="win-badge">YesStyle مستقیم</span><br>صرفه‌جویی ۵۴ تا ۶۱٪!</td>
+            </tr>
+            <tr>
+              <td><strong>Medicube PDRN Pink Peptide 30ml</strong><br><small>~120g</small></td>
+              <td><a href="https://www.amazon.com/dp/B0DBF65JYY" target="_blank" rel="noopener">Amazon US Official</a><br><strong>$14.60</strong> · OY 110ml Set $29.69!</td>
+              <td><strong>۶٬۱۲۲ ֏</strong><br><small>(پک OY = ۲٬۹۲۳ ֏/30ml!)</small></td>
+              <td><a href="https://am.iherb.com/" target="_blank" rel="noopener">am.iherb.com</a> (۷–۹ روز): <strong>۷٬۵۱۷ ֏</strong></td>
+              <td><a href="https://baseshop.am/" target="_blank" rel="noopener">Baseshop.am</a>: <strong>۱۲٬۹۰۰ ֏</strong></td>
+              <td><span class="win-badge">Amazon US / OY 110ml</span><br>صرفه‌جویی ۵۲٪+!</td>
+            </tr>
+            <tr>
+              <td><strong>Anua Peach 77% Niacin Toner 250ml</strong><br><small>~330g</small></td>
+              <td><a href="https://www.amazon.com/dp/B0CNYSWTQJ" target="_blank" rel="noopener">Amazon US Official</a><br><strong>$15.20</strong> *(عادی $19)*</td>
+              <td><strong>۷٬۳۷۹ ֏</strong></td>
+              <td><a href="https://www.yesstyle.com/" target="_blank" rel="noopener">YesStyle مستقیم</a> (وزن رایگان!): <strong>۷٬۶۷۱ ֏</strong> *(با کد ۱۰٪ ~۶٬۹۰۴ ֏)*</td>
+              <td>Sirun Ankyun (Rio Mall): <strong>۱۲٬۰۰۰ ֏</strong></td>
+              <td><span class="win-badge">Amazon US / YesStyle</span><br>صرفه‌جویی ۳۸ تا ۴۲٪</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="sec-title">
+        <h2>✈️ جدول مقایسه‌ی ارسال، پرداخت و سرعت سایت‌های جهانی به ارمنستان</h2>
+        <span class="sec-sub">تاییدشده دسامبر ۲۰۲۶</span>
+      </div>
+      <div class="tbl-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>فروشگاه</th>
+              <th>ارسال مستقیم به ارمنستان؟</th>
+              <th>سقف ارسال رایگان و سرعت</th>
+              <th>روش پرداخت برای شرایط شما</th>
+              <th>فیلتر کره‌ای اصل در SPF؟</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong><a href="https://am.iherb.com/" target="_blank" rel="noopener">am.iherb.com</a></strong></td>
+              <td>✅ <strong>بله (شریک رسمی Onex!)</strong></td>
+              <td>رایگان بالای <strong>۲۴٬۰۰۰ ֏</strong> · <strong>۷ تا ۹ روز کاری</strong> به لاکر Erebuni Plaza</td>
+              <td>کارت Revolut مستقیم روی <code>am.iherb.com</code></td>
+              <td>❌ خیر (نسخه FDA آمریکا)</td>
+            </tr>
+            <tr>
+              <td><strong><a href="https://www.yesstyle.com/" target="_blank" rel="noopener">YesStyle.com</a></strong></td>
+              <td>✅ <strong>بله (پست ارمنستان)</strong></td>
+              <td>رایگان بالای <strong>۲۳٬۱۰۰ ֏ (~$60)</strong> · ۱۵ تا ۲۰ روز کاری</td>
+              <td>Revolut با <strong>ارز USD</strong> (از پرداخت به AMD پرهیز کنید!)</td>
+              <td>✅ <strong>بله ۱۰۰٪ کره‌ای اصل</strong></td>
+            </tr>
+            <tr>
+              <td><strong><a href="https://global.oliveyoung.com/" target="_blank" rel="noopener">Olive Young Global</a></strong></td>
+              <td>✅ <strong>بله (مستقیم از سئول)</strong></td>
+              <td>رایگان بالای <strong>$60</strong> ($25 زیر آن) · ~۱۵ روز (DHL/FedEx)</td>
+              <td>Revolut مستقیم با ارز USD *(به آمریکا دیگر ارسال ندارد)*</td>
+              <td>✅ <strong>بله ۱۰۰٪ کره‌ای اصل</strong></td>
+            </tr>
+            <tr>
+              <td><strong>Amazon.com (استور رسمی)</strong></td>
+              <td>❌ فقط با <code>Onex Buy for Me</code></td>
+              <td>کارمزد ۵٪ (کف ۲٬۰۰۰ ֏) + <code>490 ֏/100g</code> · ۱۰ تا ۱۴ روز کاری</td>
+              <td>✅ <strong>بهترین برای پول نقد درام!</strong> (شارژ Onex با Telcell/EasyPay)</td>
+              <td>❌ خیر (تله FDA یا فیک متفرقه)</td>
+            </tr>
+            <tr>
+              <td><strong>Stylevana.com</strong></td>
+              <td>❌ <strong>خیر</strong> *(لیست رسمی نوامبر ۲۰۲۶)*</td>
+              <td>فقط از مسیر Onex آمریکا: ۴ تا ۷ هفته انتظار! (به‌صرفه نیست)</td>
+              <td>Onex Buy for Me (توصیه نمی‌شود)</td>
+              <td>✅ بله (ولی خیلی کند)</td>
+            </tr>
+            <tr>
+              <td><strong>Gold Apple / Hollyshop RU</strong></td>
+              <td>❌ از طریق <code>Onex Russia</code></td>
+              <td>۰٪ گمرک اوراسیا + <code>190 ֏/100g</code> · <strong>۴ تا ۷ روز کاری</strong></td>
+              <td>✅ پول نقد درام (شارژ Onex) — فقط در حراج‌های ۵۰٪ به‌صرفه</td>
+              <td>✅ بله (واردات رسمی)</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="callout gold">
+        <h3>🛍️ استراتژی طلایی ۲ سبدِ ترکیبی (حدود ۵۰٪ ارزان‌تر از خرید محلی ایروان!)</h3>
+        <ul>
+          <li><strong>سبد A — خرید با پول نقد درام از <code>Amazon US</code> عبر <code>Onex Buy for Me</code> (۱۰–۱۴ روز):</strong> کرم دور چشم رتینول Some By Mi + سرم رتینول یا یوجا + Medicube PDRN + Biodance 4-Pack + Anua Peach 77 + Probio-Cica + Briogeo Hair Mask *(زیر سقف €180 ← ۰٪ گمرک!)*.</li>
+          <li><strong>سبد B — ارسال مستقیم رایگان از <code>YesStyle.com</code> به ارمنستان با ارز USD (بالای ۲۳٬۱۰۰ ֏ + کد <code>XMAS26</code>):</strong> ضدآفتاب کره‌ای اصل <code>SKIN1004 Water-Fit</code> (۳٬۵۰۰ ֏!) + <code>BOJ Relief Sun</code> (۴٬۵۵۰ ֏!) + <code>Laneige Lip Mask</code> (۴٬۱۴۰ ֏!) + <code>Some By Mi Yuja Niacin</code>.</li>
+        </ul>
+      </div>
+    </section>
+  </div>
+
+  <div id="cart-dock" class="cart-dock hidden" role="status" aria-live="polite">
+    <div id="cart-nums" class="cart-nums"></div>
+    <div id="cart-status" class="cart-status">✓ گمرک ۰ درام</div>
+  </div>
+
+  <script>
+    (function () {
+      const FX = 361; // 1 USD ≈ 361 AMD (Dec 2026)
+      const WISHLIST = [
+        {
+          id: "supergoop", badge: "بهترین SPF آمازون", badgeCls: "pick",
+          cat: "ضدآفتاب شاین‌دار (جایگزین نمونه Lancôme)",
+          titleFa: "ضدآفتاب و پرایمر درخشان Supergoop! Glowscreen SPF 40",
+          nameEn: "Supergoop! Glowscreen SPF 40 — Sunrise (50ml)",
+          why: "کاملاً هم‌تراز Chanel Water-Fresh Tint! درخشش شامپاینی طبیعی با هیالورونیک اسید، B5 و نیاسینامید مخصوص پوست خشک؛ چون فرمول اصیل آمریکاست، تله‌ی ریفرموله‌شدن کره‌ای ندارد.",
+          priceUsd: 38.00, wtG: 105, rating: "4.5★ (11,621)", seller: "Amazon.com (1P رسمی)",
+          url: "https://www.amazon.com/dp/B088ZRZ668", altUrl: "https://www.amazon.com/dp/B0CM4JVK6H", altLabel: "نسخه بی‌رنگ LRP SPF50",
+          defaultInBox: true
+        },
+        {
+          id: "medicube", badge: "پرفروش #۱ آمازون", badgeCls: "pick",
+          cat: "سرم روشن‌کننده و پپتاید (جایگزین نمونه DE C-Luma)",
+          titleFa: "سرم پپتاید صورتی Medicube PDRN (شفافیت و Glass Skin)",
+          nameEn: "medicube PDRN Pink Peptide Serum (30ml)",
+          why: "ترکیب Salmon DNA PDRN + نیاسینامید + ۵ پپتاید که دقیقاً کنار کرم Drunk Elephant Protini درسا عالی می‌نشیند — بدون سوزش ویتامین C اسیدی در هوای سرد ایروان!",
+          priceUsd: 14.60, wtG: 145, rating: "4.7★ (29,918)", seller: "Medicube & Aprilskin (رسمی)",
+          url: "https://www.amazon.com/dp/B0DBF65JYY",
+          defaultInBox: true
+        },
+        {
+          id: "anua", badge: "ست با سلیقه هلویی درسا", badgeCls: "pick",
+          cat: "تونر شفاف‌کننده و آبرسان",
+          titleFa: "تونر اسنس ۷۷٪ هلو و نیاسینامید Anua Peach 77%",
+          nameEn: "Anua Peach 77% Niacin Essence Toner (250ml)",
+          why: "۷۷٪ عصاره‌ی هلوی تخمیرشده + سرامید + پانتنول + ۲٪ نیاسینامید ملایم؛ پوسته‌پوسته‌ی زمستانی را محو می‌کند و زیر Chanel Water-Fresh Tint بافت شیشه‌ای می‌دهد.",
+          priceUsd: 15.20, wtG: 300, rating: "4.6★ (1,113)", seller: "Anua (رسمی)",
+          url: "https://www.amazon.com/dp/B0CNYSWTQJ",
+          defaultInBox: true
+        },
+        {
+          id: "biodance", badge: "مناسب شب مهمانی و تولد", badgeCls: "pick",
+          cat: "ماسک هیدروژل کلاژن شبانه",
+          titleFa: "ماسک کلاژن عمیق شبانه‌ی BIODANCE (پک ۴ عددی)",
+          nameEn: "BIODANCE Bio-Collagen Real Deep Mask (4-Pack)",
+          why: "ماسک هیدروژل مشهوری که در طول شب کاملاً شفاف و جذب پوست می‌شود و رطوبت عمیق به پوست دهیدراته در زمستان ایروان برمی‌گرداند.",
+          priceUsd: 16.00, wtG: 180, rating: "4.5★ (54,757)", seller: "Biodance (رسمی)",
+          url: "https://www.amazon.com/dp/B0B2RM68G2",
+          defaultInBox: true
+        },
+        {
+          id: "probiocica", badge: "بهترین برای پوست خشک", badgeCls: "pick",
+          cat: "آمپول تقویت سد دفاعی (زیر DE Protini)",
+          titleFa: "آمپول ترمیم‌کننده SKIN1004 Probio-Cica (سرامید + سنتلا)",
+          nameEn: "SKIN1004 Probio-Cica Intensive Ampoule (50ml)",
+          why: "خیلی بهتر از مدل زردِ آبکی برای پوست خشک! سرشار از سرامید NP، پانتنول و لیپید ۳:۱:۱ برای قفل کردن رطوبت زیر مرطوب‌کننده.",
+          priceUsd: 15.99, wtG: 175, rating: "4.7★ (4,935)", seller: "SKIN1004 US / NA (رسمی)",
+          url: "https://www.amazon.com/dp/B0BTRWGQNV", altUrl: "https://www.amazon.com/dp/B0CSDMNRGM", altLabel: "سایز اقتصادی 95ml ($19.48)",
+          defaultInBox: true
+        },
+        {
+          id: "sbm_eye", badge: "شکار قیمت دسامبر!", badgeCls: "pick",
+          cat: "دور چشم رتینول ملایم ۲۹ سالگی",
+          titleFa: "کرم دور چشم سه‌کاره‌ی رتینول SOME BY MI (سایز بزرگ 30ml)",
+          nameEn: "SOME BY MI Retinol Intense Triple Action Eye Cream (30ml)",
+          why: "۰.۱٪ رتینول + رتینال + پپتاید بدون الکل؛ دو برابر حجم کرم دور چشم‌های معمول و فوق‌العاده سبک در حمل Onex (فقط ~۶۰ گرم!). تمام‌شده فقط ~۴٬۹۶۰ درام!",
+          priceUsd: 11.95, wtG: 60, rating: "4.4★ (2,014)", seller: "SOME BY MI_Official (رسمی)",
+          url: "https://www.amazon.com/dp/B0BMTSNW7V",
+          defaultInBox: true
+        },
+        {
+          id: "celimax", badge: "آبرسان شیریِ زمستانی", badgeCls: "",
+          cat: "تونر شیری سرامیدی (برنده نسبت به Dokdo)",
+          titleFa: "تونر شیری ۵ سرامید celimax Dual Barrier",
+          nameEn: "celimax Dual Barrier Creamy Toner (150ml)",
+          why: "برخلاف Round Lab Dokdo که آبکی و مخصوص پوست چرب است، این تونر شیری مثل یک پتوی سرامیدی برای پوست کم‌آب و کشیده‌ی زمستان عمل می‌کند.",
+          priceUsd: 18.50, wtG: 210, rating: "4.7★ (1,401)", seller: "celimax official (رسمی)",
+          url: "https://www.amazon.com/dp/B08TZGQQW9",
+          defaultInBox: false
+        },
+        {
+          id: "sbm_yuja", badge: "روشن‌کننده مرکباتی", badgeCls: "",
+          cat: "سرم ضدلک و شفافیت SOME BY MI",
+          titleFa: "سرم روشن‌کننده‌ی یوجا و ۱۰٪ نیاسینامید SOME BY MI",
+          nameEn: "SOME BY MI Yuja Niacin Anti Blemish Serum (50ml)",
+          why: "۸۳٪ عصاره یوجا (ویتامین C طبیعی) + ۱۰٪ نیاسینامید — بدون اسیدهای خشک‌کننده‌ی لاین سبز. نکته: روی YesStyle / iHerb AM کمی هم ارزان‌تر درمی‌آید!",
+          priceUsd: 19.70, wtG: 160, rating: "4.4★ (525)", seller: "SOME BY MI_Official (رسمی)",
+          url: "https://www.amazon.com/dp/B0C9LDBFH2",
+          defaultInBox: false
+        },
+        {
+          id: "laneige", badge: "روی YesStyle نصف قیمت!", badgeCls: "caution",
+          cat: "ماسک لب لوکس (ست با Bvlgari و Fenty)",
+          titleFa: "ماسک خواب لب LANEIGE — رایحه‌ی وانیل (یا هلو)",
+          nameEn: "LANEIGE Lip Sleeping Mask — Vanilla (20g)",
+          why: "نجات لب‌های خشک در سرمای ایروان با رایحه‌ی وانیل یا هلو. 💡 نکته هوشمندانه: روی آمازون $24 است ولی روی YesStyle مستقیم فقط $11.48 (~۴٬۱۴۴ درام)!",
+          priceUsd: 24.00, wtG: 85, rating: "4.7★ (7,506)", seller: "Amazon.com (1P رسمی)",
+          url: "https://www.amazon.com/dp/B072BHZ41J", altUrl: "https://www.amazon.com/dp/B0DQF1S914", altLabel: "رایحه Peach Iced Tea",
+          defaultInBox: true
+        },
+        {
+          id: "briogeo", badge: "نسخه کیک تولد وانیلی!", badgeCls: "pick",
+          cat: "ماسک موی لوکس برای موی فر / موج‌دار",
+          titleFa: "ماسک موی ترمیم‌کننده‌ی Briogeo Don't Despair, Repair!",
+          nameEn: "Briogeo Don't Despair, Repair! Hair Mask (8 oz / 236ml)",
+          why: "بدون سیلیکون و سولفات (روغن آرگان، رزهایپ و ویتامین B) — فرها را نرم و بدون وز می‌کند بدون سنگین کردن. نسخه‌ی Birthday Cake Vanilla بوی وانیل و کاکائوی گرم دارد!",
+          priceUsd: 27.30, wtG: 315, rating: "4.4★ (5,571)", seller: "Briogeo (رسمی)",
+          url: "https://www.amazon.com/dp/B0FJTDDNM1", altUrl: "https://www.amazon.com/dp/B00J4R760C", altLabel: "نسخه کلاسیک گل‌دار",
+          defaultInBox: true
+        },
+        {
+          id: "eos", badge: "#۱ پرفروش کل Beauty آمازون", badgeCls: "",
+          cat: "لوسیون بدن وانیلی (ست با Nutrius)",
+          titleFa: "لوسیون بدن ۲۴ ساعته eos — رایحه‌ی Vanilla Cashmere",
+          nameEn: "eos Shea Better Body Lotion — Vanilla Cashmere (473ml)",
+          why: "رایحه‌ی وانیل، کارامل گرم و مشک نرم؛ ۱۰۰٪ مجاز برای حمل هوایی (برخلاف اسپری الکلی Sol de Janeiro). فقط به‌خاطر بطری ۴۷۳ میل (~۵۴۰ گرم) حدود ۲٬۹۰۰ درام کرایه حمل اضافه دارد.",
+          priceUsd: 9.97, wtG: 540, rating: "4.7★ (97,173)", seller: "Amazon.com (1P رسمی)",
+          url: "https://www.amazon.com/dp/B08KT2Z93D",
+          defaultInBox: false
+        },
+        {
+          id: "boj_yesstyle", badge: "کره‌ای اصل روی YesStyle!", badgeCls: "pick",
+          cat: "ضدآفتاب کره‌ای اصل (فیلتر کره‌ای PA++++)",
+          titleFa: "ضدآفتاب برنج و پروبیوتیک Beauty of Joseon + SKIN1004",
+          nameEn: "BOJ Relief Sun ($12.60) & SKIN1004 Hyalu-Cica ($9.70) — YesStyle Direct",
+          why: "به‌جای نسخه‌های آمریکاییِ FDA روی آمازون، این دو شاهکارِ پوست خشک را مستقیم از YesStyle با ارسال رایگان به ارمنستان بخرید: SKIN1004 فقط ۳٬۵۰۰ درام و BOJ فقط ۴٬۵۵۰ درام!",
+          priceUsd: 12.60, wtG: 95, rating: "4.8★ (فیلتر کره‌ای اصل)", seller: "YesStyle Direct (ارسال رایگان ≥23.1k ֏)",
+          url: "https://www.yesstyle.com/en/list.html?q=Beauty+of+Joseon+Relief+Sun&bpt=48",
+          altUrl: "https://www.yesstyle.com/en/list.html?q=SKIN1004+Hyalu-Cica+Water-Fit+Sun+Serum&bpt=48",
+          altLabel: "لینک SKIN1004 ($9.70)",
+          isDirectNoOnex: true,
+          defaultInBox: false
+        }
+      ];
+
+      const selected = new Set(WISHLIST.filter((x) => x.defaultInBox).map((x) => x.id));
+      const toFa = (n) => String(n).replace(/\d/g, (d) => "۰۱۲۳۴۵۶۷۸۹"[d]);
+      const fmtAmd = (n) => toFa(Math.round(n).toLocaleString("en-US")) + " ֏";
+
+      function landedAmd(item) {
+        if (item.isDirectNoOnex) return item.priceUsd * FX;
+        return item.priceUsd * 1.05 * FX + (item.wtG / 100) * 490;
+      }
+
+      function renderWishlist() {
+        const grid = document.getElementById("wishlist-grid");
+        grid.innerHTML = WISHLIST.map((item) => {
+          const isOn = selected.has(item.id);
+          const amd = landedAmd(item);
+          return `
+            <article class="p-card ${isOn ? "selected" : ""}">
+              <div class="p-top">
+                <span class="p-cat ${item.badgeCls}">${item.badge || item.cat}</span>
+                <button class="chk-btn ${isOn ? "on" : ""}" data-toggle="${item.id}" type="button">${isOn ? "✓ در سبد" : "+ سبد"}</button>
+              </div>
+              <h3 class="p-title">${item.titleFa}</h3>
+              <div class="p-en">${item.nameEn}</div>
+              <p class="p-why">${item.why}</p>
+              <div class="p-meta">
+                <span>⭐ ${item.rating}</span>
+                <span>⚖️ ~${toFa(item.wtG)}g</span>
+                <span>🏷️ ${item.seller}</span>
+              </div>
+              <div class="p-price-row">
+                <div class="p-price">$${item.priceUsd.toFixed(2)}<small>تمام‌شده ایروان: ~${fmtAmd(amd)}</small></div>
+                <div class="p-actions">
+                  ${item.altUrl ? `<a class="btn-link alt" href="${item.altUrl}" target="_blank" rel="noopener">${item.altLabel}</a>` : ""}
+                  <a class="btn-link" href="${item.url}" target="_blank" rel="noopener">مشاهده و خرید ↗</a>
+                </div>
+              </div>
+            </article>
+          `;
+        }).join("");
+
+        grid.querySelectorAll("[data-toggle]").forEach((btn) => {
+          btn.addEventListener("click", () => {
+            const id = btn.dataset.toggle;
+            if (selected.has(id)) selected.delete(id); else selected.add(id);
+            renderWishlist();
+            updateCartDock();
+          });
+        });
+      }
+
+      function updateCartDock() {
+        const dock = document.getElementById("cart-dock");
+        const items = WISHLIST.filter((x) => selected.has(x.id) && !x.isDirectNoOnex);
+        if (!items.length) { dock.classList.add("hidden"); return; }
+        dock.classList.remove("hidden");
+        const usd = items.reduce((s, x) => s + x.priceUsd, 0);
+        const wtKg = items.reduce((s, x) => s + x.wtG, 0) / 1000;
+        const bfmFeeAmd = Math.max(2000, usd * 0.05 * FX);
+        const shipAmd = wtKg <= 1 ? wtKg * 4900 : wtKg * 6000;
+        const totalAmd = usd * FX + bfmFeeAmd + shipAmd;
+        const eur = usd / 1.0865;
+        document.getElementById("cart-nums").innerHTML =
+          `📦 <strong>${toFa(items.length)} قلم آمازون</strong> (${toFa(wtKg.toFixed(2))} kg) · جمع کالا: <strong>$${usd.toFixed(2)}</strong> (~€${Math.round(eur)}) · کل تمام‌شده با Onex: <strong>~${fmtAmd(totalAmd)}</strong>`;
+        const st = document.getElementById("cart-status");
+        if (eur <= 180) {
+          st.className = "cart-status";
+          st.textContent = "✓ زیر سقف €180 (گمرک ۰ ֏)";
+        } else {
+          st.className = "cart-status over";
+          st.textContent = "⚠️ بالای سقف امن €180 — به ۲ بسته تقسیم کنید!";
+        }
+      }
+
+      document.querySelectorAll(".tab-btn").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          const target = btn.dataset.tab;
+          document.querySelectorAll(".tab-btn").forEach((b) => b.classList.toggle("active", b === btn));
+          document.querySelectorAll(".tab-panel").forEach((p) => p.classList.toggle("active", p.id === "tab-" + target));
+          window.scrollTo({ top: 0, behavior: "smooth" });
+        });
+      });
+
+      renderWishlist();
+      updateCartDock();
+    })();
+  </script>
+</body>
+</html>
